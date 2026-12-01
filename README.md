@@ -9,20 +9,6 @@ O **FINNK** é uma aplicação completa e responsiva (*Mobile-First*) projetada 
 Você pode acessar e testar o **FINNK** diretamente pelo navegador, sem precisar instalar nada localmente:
 
 * **Aplicação Web (Firebase Hosting):** [https://finnk-69cc7.web.app](https://finnk-69cc7.web.app)
-* **API Backend (Render):** [https://finnk.onrender.com](https://finnk.onrender.com) *(Documentação Swagger em `/docs`)*
-* **App Android (APK v1.1.0):** [`frontend/android/app/build/outputs/apk/debug/app-debug.apk`](frontend/android/app/build/outputs/apk/debug/app-debug.apk)
-
-### 👤 Conta Demonstrativa (Apresentação Acadêmica)
-
-Para explorar todas as funcionalidades já populadas com histórico mensal, cartões, compras parceladas, orçamentos e consultas ao Assistente de IA, utilize o perfil demonstrativo exclusivo:
-
-| Campo | Credencial |
-| :--- | :--- |
-| **Nome** | `Gabriela Ortega` |
-| **E-mail** | `gabriela.ortega.demo@finnk.com` |
-| **Senha** | `12345678` |
-
-> **Nota:** Como a API Backend está hospedada no plano gratuito do Render, a primeira requisição após um período de inatividade pode levar alguns segundos para acordar o servidor (*cold start*). As navegações seguintes utilizam cache inteligente em memória e respondem instantaneamente.
 
 ---
 
