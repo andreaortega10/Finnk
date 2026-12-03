@@ -143,8 +143,8 @@ export function DashboardPage({ onNavigate }) {
         {/* Saldo Projetado com horizonte explícito e composição */}
         <div className="pastel-card rounded-3xl p-5 border-l-4 border-l-indigo-500 flex flex-col justify-between">
           <div>
-            <div className="flex items-center justify-between mb-2">
-              <span className="text-xs font-semibold text-slate-600 line-clamp-1" title={analytics?.projected_balance_label}>
+            <div className="flex items-start justify-between gap-2 mb-2">
+              <span className="text-xs font-semibold text-slate-600 leading-snug">
                 {analytics?.projected_balance_label || 'Saldo Projetado'}
               </span>
               <div className="w-8 h-8 rounded-full bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">
